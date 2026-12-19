@@ -6,14 +6,14 @@ Model Context Protocol (MCP) server for **[Tailwind Social](https://social.tailw
 
 | Plan | Monthly | Accounts | Cost / Account | Deliveries / mo | MCP & API |
 | --- | --- | --- | --- | --- | --- |
-| **Free** | **€0 / $0** | 3 direct channels | €0.00 | 30 | Included |
+| **Free** | **€0 / $0** | 3 channels (incl. IG/FB/Threads/LinkedIn, excl. X) | €0.00 | 15 | Included |
 | **Starter** | **€7.50** | 10 accounts | €0.75 | 300 | Included |
 | **Creator** | **€15** | 20 accounts | €0.75 | 750 | Included |
 | **Growth** | **€25** | 30 accounts | €0.83 | 1,500 | Included |
 | **Agency** | **€49** | 150 accounts | €0.33 | 5,000 | Included |
 | **Scale** | **€119** | 500 accounts | €0.24 | 15,000 | Included |
 
-*Free tier covers direct zero-cost channels (Telegram, Discord, Slack, Mastodon, WordPress, Dev.to, Hashnode, Ghost). Managed OAuth channels (Instagram, TikTok, Facebook, Threads, YouTube, LinkedIn, Pinterest, Bluesky) start on Starter (€7.50/mo).*
+*Free tier covers any 3 channels including Instagram, Facebook, Threads, LinkedIn, YouTube, Pinterest, Bluesky, Telegram, Discord, Slack, Mastodon, WordPress, Dev.to, Hashnode, and Ghost (15 deliveries/month, 10 AI credits). Only X (Twitter) requires Starter (€7.50/mo) or higher due to per-request X API fees.*
 
 See full machine-readable pricing at [https://social.tailwind.reviews/pricing.md](https://social.tailwind.reviews/pricing.md).
 

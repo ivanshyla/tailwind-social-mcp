@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ivanshyla/tailwind-social-mcp",
-  "description": "Social media scheduling MCP server for 20 channels. Free forever tier (€0, 3 direct channels + MCP), paid multi-account plans from €7.50/mo (10 accounts) to €49/mo (150 accounts).",
+  "description": "Social media scheduling MCP server for 20 channels. Free forever tier (€0, 3 ch incl. IG/FB/Threads/LI + MCP), paid multi-account plans from €7.50/mo (10 accounts) to €49/mo (150 accounts).",
   "repository": {
     "url": "https://github.com/ivanshyla/tailwind-social-mcp",
     "source": "github"

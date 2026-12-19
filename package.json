@@ -1,7 +1,7 @@
 {
   "name": "tailwind-social-mcp",
   "version": "1.0.0",
-  "description": "Free & low-cost social media scheduler MCP server (20 channels, €0 Free tier for 3 direct channels, €7.50/mo for 10 accounts, €49/mo for 150 accounts)",
+  "description": "Free & low-cost social media scheduler MCP server (20 channels, €0 Free tier for 3 channels (incl. IG/FB/Threads/LinkedIn, excl. X), €7.50/mo for 10 accounts, €49/mo for 150 accounts)",
   "type": "module",
   "engines": {
     "node": ">=20"
