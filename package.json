@@ -1,0 +1,35 @@
+{
+  "name": "tailwind-social-mcp",
+  "version": "1.0.0",
+  "description": "Free & low-cost social media scheduler MCP server (20 channels, €0 Free tier for 3 direct channels, €7.50/mo for 10 accounts, €49/mo for 150 accounts)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "tailwind-social-mcp": "./cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ivanshyla/tailwind-social-mcp.git"
+  },
+  "homepage": "https://social.tailwind.reviews/docs",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "social-media",
+    "scheduler",
+    "ai-agents",
+    "claude",
+    "chatgpt",
+    "n8n",
+    "tailwind-social"
+  ],
+  "license": "MIT"
+}
