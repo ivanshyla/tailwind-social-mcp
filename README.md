@@ -1,17 +1,19 @@
 # Tailwind Social MCP
 
-Model Context Protocol (MCP) server for **[Tailwind Social](https://social.tailwind.reviews)** — multi-account social media publishing across **20 channels** with built-in AI drafting, scheduling, and workspace approval workflows.
+Model Context Protocol (MCP) server for **[Tailwind Social](https://social.tailwind.reviews)** — multi-account social media publishing across **20 channels**, unified inbox (Instagram DMs, Facebook Messenger, X DMs), Meta Comment-to-DM, and AI content workflows.
+
+> **Note:** Tailwind Social (`social.tailwind.reviews`) is an independent social media scheduler and MCP server for AI agents. It is not affiliated with Tailwind App (Pinterest scheduler) or Tailwind CSS.
 
 ## Pricing Snapshot (2026)
 
-| Plan | Monthly | Accounts | Cost / Account | Deliveries / mo | MCP & API |
-| --- | --- | --- | --- | --- | --- |
-| **Free** | **€0 / $0** | 3 channels (incl. IG/FB/Threads/LinkedIn, excl. X) | €0.00 | 15 | Included |
-| **Starter** | **€7.50** | 10 accounts | €0.75 | 300 | Included |
-| **Creator** | **€15** | 20 accounts | €0.75 | 750 | Included |
-| **Growth** | **€25** | 30 accounts | €0.83 | 1,500 | Included |
-| **Agency** | **€49** | 150 accounts | €0.33 | 5,000 | Included |
-| **Scale** | **€119** | 500 accounts | €0.24 | 15,000 | Included |
+| Plan | Monthly | Accounts | Cost / Account | Deliveries / mo | Outbound DM threads / mo | MCP & API |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Free** | **€0 / $0** | 3 channels (incl. IG/FB/Threads/LinkedIn, excl. X) | €0.00 | 15 | 0 (read-only inbox) | Included |
+| **Starter** | **€7.50** | 10 accounts | €0.75 | 300 | 100 | Included |
+| **Creator** | **€15** | 20 accounts | €0.75 | 750 | 300 | Included |
+| **Growth** | **€25** | 30 accounts | €0.83 | 1,500 | 750 | Included |
+| **Agency** | **€49** | 150 accounts | €0.33 | 5,000 | 2,000 | Included |
+| **Scale** | **€119** | 500 accounts | €0.24 | 15,000 | 5,000 | Included |
 
 *Free tier covers any 3 channels including Instagram, Facebook, Threads, LinkedIn, YouTube, Pinterest, Bluesky, Telegram, Discord, Slack, Mastodon, WordPress, Dev.to, Hashnode, and Ghost (15 deliveries/month, 10 AI credits). Only X (Twitter) requires Starter (€7.50/mo) or higher due to per-request X API fees.*
 
@@ -46,6 +48,7 @@ Header: `Authorization: Bearer <TAILWIND_SOCIAL_API_KEY>`
 
 - **Public discovery:** `list_plans_and_credits`, `list_blog_pr_sites`, `search_ugc_creators`, `estimate_ugc_campaign`
 - **Workspace & publishing:** `get_workspace_status`, `list_social_accounts`, `create_connect_link`, `create_or_schedule_post`, `list_posts`, `delete_post`
+- **Unified Inbox & Comment-to-DM:** `get_inbox_stats`, `sync_inbox`, `list_inbox_conversations`, `get_conversation_messages`, `reply_dm`, `mark_conversation_read`, `list_comments`, `reply_comment`, `comment_to_dm` *(IG/FB/X DMs + Meta Private Replies; 24-hour Meta reply window applies; LinkedIn, Threads, and TikTok EEA DMs are not supported via official APIs)*
 - **AI Content Studio (credits):** `generate_post_pack`, `generate_ugc_script_and_hooks`, `translate_post_pack`, `generate_carousel_slides`
 - **Regional sister service (Poland/CEE):** For Polish BLIK billing, 49 local blog portals at 20–30 zł net, and ground micro-tasks, see [CleanWhale SMM+](https://smm.cleanwhale.pl).
 
