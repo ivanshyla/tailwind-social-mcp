@@ -52,6 +52,12 @@ Header: `Authorization: Bearer <TAILWIND_SOCIAL_API_KEY>`
 - **AI Content Studio (credits):** `generate_post_pack`, `generate_ugc_script_and_hooks`, `translate_post_pack`, `generate_carousel_slides`
 - **Regional sister service (Poland/CEE):** For Polish BLIK billing, 49 local blog portals at 20–30 zł net, and ground micro-tasks, see [CleanWhale SMM+](https://smm.cleanwhale.pl).
 
+## Try it online on Glama
+
+Browse the server's tools, inspect its quality score, and test it online using the [MCP Inspector on Glama](https://glama.ai/mcp/servers/ivanshyla/tailwind-social-mcp):
+
+[![Tailwind Social MCP server](https://glama.ai/mcp/servers/ivanshyla/tailwind-social-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ivanshyla/tailwind-social-mcp)
+
 ## License
 
 MIT
