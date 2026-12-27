@@ -1,0 +1,34 @@
+{
+  "name": "Tailwind Social: Instagram Comment-to-DM",
+  "nodes": [
+    {
+      "parameters": { "httpMethod": "POST", "path": "tailwind-comment-dm", "responseMode": "onReceived" },
+      "id": "webhook-in",
+      "name": "Tailwind Social Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": { "conditions": { "string": [{ "value1": "={{ $json.body.type }}", "value2": "inbox.comment_received" }, { "value1": "={{ ($json.body.data.text || '').toLowerCase() }}", "operation": "contains", "value2": "guide" }] } },
+      "id": "filter-keyword",
+      "name": "Match Keyword (guide)",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [480, 300]
+    },
+    {
+      "parameters": { "method": "POST", "url": "=https://social.tailwind.reviews/api/inbox/comments/{{ $json.body.data.id }}/dm", "sendHeaders": true, "headerParameters": { "parameters": [{ "name": "Authorization", "value": "Bearer YOUR_TAILWIND_SOCIAL_API_KEY" }, { "name": "Content-Type", "value": "application/json" }] }, "sendBody": true, "specifyBody": "json", "jsonBody": "={{ { content: 'Here is the link you asked for: https://YOUR_SITE.com/guide' } }}" },
+      "id": "send-dm",
+      "name": "Send Meta Private Reply (DM)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [740, 260]
+    }
+  ],
+  "connections": {
+    "Tailwind Social Webhook": { "main": [[{ "node": "Match Keyword (guide)", "type": "main", "index": 0 }]] },
+    "Match Keyword (guide)": { "main": [[{ "node": "Send Meta Private Reply (DM)", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

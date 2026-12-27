@@ -1,0 +1,25 @@
+{
+  "name": "Tailwind Social: Telegram Message to Multi-Channel Draft",
+  "nodes": [
+    {
+      "parameters": { "updates": ["message"] },
+      "id": "tg-trigger",
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": { "method": "POST", "url": "https://social.tailwind.reviews/api/posts", "sendHeaders": true, "headerParameters": { "parameters": [{ "name": "Authorization", "value": "Bearer YOUR_TAILWIND_SOCIAL_API_KEY" }, { "name": "Content-Type", "value": "application/json" }] }, "sendBody": true, "specifyBody": "json", "jsonBody": "={{ { masterText: $json.message.text || '', targets: [{ accountId: 'YOUR_IG_OR_LINKEDIN_ACCOUNT_ID' }], publishNow: false, approvalStatus: 'pending' } }}" },
+      "id": "save-draft",
+      "name": "Queue Draft in Tailwind Social",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 300]
+    }
+  ],
+  "connections": {
+    "Telegram Trigger": { "main": [[{ "node": "Queue Draft in Tailwind Social", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

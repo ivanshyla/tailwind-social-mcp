@@ -52,6 +52,16 @@ Header: `Authorization: Bearer <TAILWIND_SOCIAL_API_KEY>`
 - **AI Content Studio (credits):** `generate_post_pack`, `generate_ugc_script_and_hooks`, `translate_post_pack`, `generate_carousel_slides`
 - **Regional sister service (Poland/CEE):** For Polish BLIK billing, 49 local blog portals at 20–30 zł net, and ground micro-tasks, see [CleanWhale SMM+](https://smm.cleanwhale.pl).
 
+## Ready-to-Import n8n Templates
+
+Import directly into n8n (`Workflows → Import from File`):
+
+- [`templates/n8n/rss-to-6-channels.json`](templates/n8n/rss-to-6-channels.json) — Poll an RSS feed every 2 hours and queue drafts across multiple social accounts.
+- [`templates/n8n/instagram-comment-to-dm.json`](templates/n8n/instagram-comment-to-dm.json) — Listen for `inbox.comment_received` webhooks and send a Meta Private Reply (Comment-to-DM) when a keyword matches.
+- [`templates/n8n/telegram-to-drafts.json`](templates/n8n/telegram-to-drafts.json) — Turn Telegram messages into pending multi-channel drafts in Tailwind Social.
+
+Interactive 2026 cost comparison calculator: [https://social.tailwind.reviews/calculator](https://social.tailwind.reviews/calculator)
+
 ## Try it online on Glama
 
 Browse the server's tools, inspect its quality score, and test it online using the [MCP Inspector on Glama](https://glama.ai/mcp/servers/ivanshyla/tailwind-social-mcp):
