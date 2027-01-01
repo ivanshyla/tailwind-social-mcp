@@ -1,0 +1,16 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      TAILWIND_SOCIAL_API_KEY:
+        type: string
+        description: Workspace Bearer API key from https://social.tailwind.reviews/register (optional for public catalog tools)
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['cli.mjs'],
+      env: config.TAILWIND_SOCIAL_API_KEY
+        ? { TAILWIND_SOCIAL_API_KEY: config.TAILWIND_SOCIAL_API_KEY }
+        : {}
+    })
